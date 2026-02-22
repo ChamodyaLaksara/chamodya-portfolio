@@ -1,0 +1,115 @@
+/* ===== Portfolio Section ===== */
+.portfolio {
+  padding: 80px 0;
+}
+
+.portfolio .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* ===== Grid ===== */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* ===== Card ===== */
+.portfolio-item {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #111;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Preview Area ===== */
+.portfolio-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background: transparent;
+}
+
+/* Wrapper that fills the card */
+.iframe-wrapper {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* Real website size inside */
+.portfolio-iframe {
+  width: 100vw;     /* use viewport width */
+  height: 100vh;    /* use viewport height */
+  border: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  /* 🔥 Make it behave like background-size: cover */
+  transform: translate(-50%, -50%) scale(0.35);
+  transform-origin: center;
+
+  pointer-events: none; /* preview click disable */
+}
+
+/* ===== Overlay ===== */
+.portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  text-align: center;
+  padding: 20px;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-overlay h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.portfolio-overlay p {
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* ===== Button ===== */
+.btn.btn-primary {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: #5a6cff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn.btn-primary:hover {
+  background: #4a5bff;
+}
