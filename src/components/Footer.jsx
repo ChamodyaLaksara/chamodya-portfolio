@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiGithub, FiLinkedin, FiTwitter, FiInstagram, FiX } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiInstagram, FiX } from 'react-icons/fi';
 import './Footer.css';
 
 const Footer = () => {
